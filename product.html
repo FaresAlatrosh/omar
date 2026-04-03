@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Elegance Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ELEGANCE</div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="cart-icon">🛒<span class="cart-badge">3</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Product Details -->
+    <section class="section">
+        <div class="container">
+            <div class="product-detail">
+                <div>
+                    <div class="product-image-container">
+                        <input type="radio" name="gallery" id="img1" checked>
+                        <input type="radio" name="gallery" id="img2">
+                        <input type="radio" name="gallery" id="img3">
+                        <input type="radio" name="gallery" id="img4">
+                        <div class="product-detail-image">
+                            <label for="img1" class="gallery-main-img">
+                                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="Classic Tailored Suit - View 1" loading="lazy" onerror="this.style.display='none'; this.parentElement.parentElement.style.background='var(--card-bg)';">
+                            </label>
+                            <label for="img2" class="gallery-main-img">
+                                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800" alt="Classic Tailored Suit - View 2" loading="lazy" onerror="this.style.display='none'; this.parentElement.parentElement.style.background='var(--card-bg)';">
+                            </label>
+                            <label for="img3" class="gallery-main-img">
+                                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800" alt="Classic Tailored Suit - View 3" loading="lazy" onerror="this.style.display='none'; this.parentElement.parentElement.style.background='var(--card-bg)';">
+                            </label>
+                            <label for="img4" class="gallery-main-img">
+                                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800" alt="Classic Tailored Suit - View 4" loading="lazy" onerror="this.style.display='none'; this.parentElement.parentElement.style.background='var(--card-bg)';">
+                            </label>
+                        </div>
+                        <div class="image-gallery">
+                            <label for="img1" class="gallery-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200" alt="View 1" loading="lazy" onerror="this.style.display='none';">
+                            </label>
+                            <label for="img2" class="gallery-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=200" alt="View 2" loading="lazy" onerror="this.style.display='none';">
+                            </label>
+                            <label for="img3" class="gallery-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200" alt="View 3" loading="lazy" onerror="this.style.display='none';">
+                            </label>
+                            <label for="img4" class="gallery-thumbnail">
+                                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200" alt="View 4" loading="lazy" onerror="this.style.display='none';">
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-detail-info">
+                    <h1>Classic Tailored Suit</h1>
+                    <div class="product-detail-price">$599</div>
+                    <div class="product-description">
+                        <p>Experience the epitome of sophistication with our Classic Tailored Suit. Crafted from premium Italian wool, this suit embodies timeless elegance and impeccable fit.</p>
+                        <p>Features:</p>
+                        <ul style="list-style: none; padding-left: 0; line-height: 2;">
+                            <li>✓ Premium Italian wool fabric</li>
+                            <li>✓ Hand-stitched details</li>
+                            <li>✓ Fully lined interior</li>
+                            <li>✓ Available in multiple colors</li>
+                            <li>✓ Free alterations included</li>
+                        </ul>
+                    </div>
+                    <div class="size-selection">
+                        <h3>Select Size</h3>
+                        <div class="size-buttons">
+                            <button class="size-btn">S</button>
+                            <button class="size-btn">M</button>
+                            <button class="size-btn active">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+                    <a href="cart.html" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ELEGANCE</h3>
+                    <p>Premium fashion for the modern sophisticate. Discover timeless elegance in every piece.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Guide</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@elegance.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Fashion Street, New York, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elegance Fashion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+</body>
+</html>

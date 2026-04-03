@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Elegance Fashion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ELEGANCE</div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="cart-icon active">🛒</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cart Header -->
+    <section class="section" style="padding-top: 6rem; padding-bottom: 3rem;">
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 1rem;">Shopping Cart</h1>
+            <p style="text-align: center; color: var(--text-secondary);">
+                Review your items before checkout
+            </p>
+        </div>
+    </section>
+
+    <!-- Cart Items -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="cart-container">
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300" alt="Classic Tailored Suit" loading="lazy" onerror="this.style.display='none'; this.parentElement.style.background='var(--secondary-bg)';">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>Classic Tailored Suit</h3>
+                        <p>Size: L</p>
+                        <p style="color: var(--text-muted);">Premium Italian wool, Hand-stitched details</p>
+                    </div>
+                    <div class="cart-item-price">$599</div>
+                    <div class="cart-item-quantity">
+                        <button class="quantity-btn">-</button>
+                        <span style="min-width: 30px; text-align: center;">1</span>
+                        <button class="quantity-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300" alt="Luxury Leather Jacket" loading="lazy" onerror="this.style.display='none'; this.parentElement.style.background='var(--secondary-bg)';">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>Luxury Leather Jacket</h3>
+                        <p>Size: M</p>
+                        <p style="color: var(--text-muted);">Genuine leather, Premium quality</p>
+                    </div>
+                    <div class="cart-item-price">$799</div>
+                    <div class="cart-item-quantity">
+                        <button class="quantity-btn">-</button>
+                        <span style="min-width: 30px; text-align: center;">1</span>
+                        <button class="quantity-btn">+</button>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=300" alt="Premium Cotton Shirt" loading="lazy" onerror="this.style.display='none'; this.parentElement.style.background='var(--secondary-bg)';">
+                    </div>
+                    <div class="cart-item-info">
+                        <h3>Premium Cotton Shirt</h3>
+                        <p>Size: L</p>
+                        <p style="color: var(--text-muted);">100% Organic cotton, Comfortable fit</p>
+                    </div>
+                    <div class="cart-item-price">$129</div>
+                    <div class="cart-item-quantity">
+                        <button class="quantity-btn">-</button>
+                        <span style="min-width: 30px; text-align: center;">2</span>
+                        <button class="quantity-btn">+</button>
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <div class="cart-summary-row">
+                        <span>Subtotal</span>
+                        <span>$1,656</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span>Shipping</span>
+                        <span>$25</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span>Tax</span>
+                        <span>$132.48</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span>Total</span>
+                        <span>$1,813.48</span>
+                    </div>
+                    <a href="#" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 2rem;">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ELEGANCE</h3>
+                    <p>Premium fashion for the modern sophisticate. Discover timeless elegance in every piece.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Guide</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@elegance.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Fashion Street, New York, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elegance Fashion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+</body>
+</html>
